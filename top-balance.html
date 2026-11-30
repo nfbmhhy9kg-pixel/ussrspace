@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Топ по балансу — USSR SPACE</title>
+    <meta name="description" content="Топ игроков сервера USSR SPACE по балансу">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <nav class="nav">
+        <div class="nav__inner">
+            <a class="nav__logo" href="index.html">USSR SPACE</a>
+            <button class="nav__toggle" id="nav-toggle" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__links" id="nav-links">
+                <li><a class="nav__link" href="index.html">Главная</a></li>
+                                <li><a class="nav__link" href="community.html">Сообщество</a></li>
+                <li><a class="nav__link" href="login.html">Вход / Регистрация</a></li>
+                <li><a class="nav__link" href="top-balance.html">Топ по балансу</a></li>
+                <li><a class="nav__link" href="top-work.html">Топ по уровню в работе</a></li>
+                <li><a class="nav__link" href="rulers.html">Правители миров</a></li>
+                <li><a class="nav__link" href="forum.html">Форум</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="hero__inner">
+            <h1 class="hero__title">Топ по балансу</h1>
+            <p class="hero__subtitle">Самые богатые игроки</p>
+        </div>
+    </header>
+
+    <section class="section" id="top">
+        <div class="section__inner">
+            <h2 class="section__title">Топ по балансу</h2>
+
+            <p class="top__notice">
+                Данные будут пополняться :: не видите себя? пишите дс <span class="top__discord">zen1thhstar</span>
+            </p>
+
+            <div class="podium">
+                <!-- 2nd Place -->
+                <div class="podium__place podium__place--2">
+                    <div class="podium__avatar">
+                        <img src="BTA.png" alt="BTA" loading="lazy">
+                    </div>
+                    <span class="podium__name">BTA</span>
+                    <span class="podium__balance">63кк</span>
+                    <div class="podium__pedestal">
+                        <span class="podium__num">2</span>
+                    </div>
+                </div>
+
+                <!-- 1st Place -->
+                <div class="podium__place podium__place--1">
+                    <div class="podium__avatar">
+                        <img src="Warl0rd.png" alt="Warl0rd" loading="lazy">
+                    </div>
+                    <span class="podium__name">Warl0rd</span>
+                    <span class="podium__balance">94kk</span>
+                    <div class="podium__pedestal">
+                        <span class="podium__crown">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm0 3h14v2H5v-2z"/>
+                            </svg>
+                        </span>
+                        <span class="podium__num">1</span>
+                    </div>
+                </div>
+
+                <!-- 3rd Place -->
+                <div class="podium__place podium__place--3">
+                    <div class="podium__avatar">
+                        <img src="Ultralapka1.png" alt="Ultralapka1" loading="lazy">
+                    </div>
+                    <span class="podium__name">Ultralapka1</span>
+                    <span class="podium__balance">12.5кк</span>
+                    <div class="podium__pedestal">
+                        <span class="podium__num">3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p class="footer__copy">© <span id="year">2026</span> USSR SPACE</p>
+            <p class="footer__site">ussr.space</p>
+            <p class="footer__powered">Powered by <span class="footer__author">zen1thhstar</span></p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>IP скопирован!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
