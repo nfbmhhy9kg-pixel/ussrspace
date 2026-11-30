@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подключение — USSR SPACE</title>
+    <meta name="description" content="Как подключиться к серверу USSR SPACE">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <nav class="nav">
+        <div class="nav__inner">
+            <a class="nav__logo" href="index.html">USSR SPACE</a>
+            <button class="nav__toggle" id="nav-toggle" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__links" id="nav-links">
+                <li><a class="nav__link" href="index.html">Главная</a></li>
+                                <li><a class="nav__link" href="community.html">Сообщество</a></li>
+                <li><a class="nav__link" href="login.html">Вход / Регистрация</a></li>
+                <li><a class="nav__link" href="top-balance.html">Топ по балансу</a></li>
+                <li><a class="nav__link" href="top-work.html">Топ по уровню в работе</a></li>
+                <li><a class="nav__link" href="rulers.html">Правители миров</a></li>
+                <li><a class="nav__link" href="forum.html">Форум</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="hero__inner">
+            <h1 class="hero__title">Как подключиться</h1>
+            <p class="hero__subtitle">mc.ussr.space</p>
+
+            <div class="hero__ip-wrap">
+                <button class="ip-btn" id="copy-ip-btn" title="Скопировать IP">
+                    <span class="ip-btn__text">mc.ussr.space</span>
+                </button>
+                <button class="copy-icon" id="copy-icon-btn" title="Скопировать IP" aria-label="Скопировать IP-адрес">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" id="connect">
+        <div class="section__inner">
+            <h2 class="section__title">Как подключиться</h2>
+            <ol class="steps">
+                <li class="step">
+                    <span class="step__num">1</span>
+                    <p class="step__text">Скопируй IP-адрес сервера</p>
+                </li>
+                <li class="step">
+                    <span class="step__num">2</span>
+                    <p class="step__text">Запусти Minecraft</p>
+                </li>
+                <li class="step">
+                    <span class="step__num">3</span>
+                    <p class="step__text">Добавь сервер</p>
+                </li>
+                <li class="step">
+                    <span class="step__num">4</span>
+                    <p class="step__text">Играй!</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p class="footer__copy">© <span id="year">2026</span> USSR SPACE</p>
+            <p class="footer__site">ussr.space</p>
+            <p class="footer__powered">Powered by <span class="footer__author">zen1thhstar</span></p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>IP скопирован!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

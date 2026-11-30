@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форум — USSR SPACE</title>
+    <meta name="description" content="Форум сервера USSR SPACE — создавайте темы и отвечайте в ветках">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <nav class="nav">
+        <div class="nav__inner">
+            <a class="nav__logo" href="index.html">USSR SPACE</a>
+            <button class="nav__toggle" id="nav-toggle" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav__links" id="nav-links">
+                <li><a class="nav__link" href="index.html">Главная</a></li>
+                                <li><a class="nav__link" href="community.html">Сообщество</a></li>
+                <li><a class="nav__link" href="login.html">Вход / Регистрация</a></li>
+                <li><a class="nav__link" href="top-balance.html">Топ по балансу</a></li>
+                <li><a class="nav__link" href="top-work.html">Топ по уровню в работе</a></li>
+                <li><a class="nav__link" href="rulers.html">Правители миров</a></li>
+                <li><a class="nav__link" href="forum.html">Форум</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="hero__inner">
+            <h1 class="hero__title">Форум</h1>
+            <p class="hero__subtitle">Создавайте темы и отвечайте в ветках</p>
+        </div>
+    </header>
+
+    <section class="section forum-page">
+        <div class="section__inner">
+            <h2 class="section__title">Форум USSR SPACE</h2>
+
+            <!-- Форма создания темы -->
+            <form class="forum__new-topic" id="new-topic-form">
+                <h3 class="forum__form-title">Создать тему</h3>
+                <div class="forum__row">
+                    <div class="forum__col">
+                        <label class="forum__label">Тема</label>
+                        <input type="text" name="title" class="forum__input" placeholder="Название темы" required>
+                    </div>
+                    <div class="forum__col">
+                        <label class="forum__label">Автор</label>
+                        <input type="text" name="author" class="forum__input" placeholder="Ваш ник">
+                    </div>
+                </div>
+                <div class="forum__row">
+                    <div class="forum__col full">
+                        <label class="forum__label">Описание</label>
+                        <textarea name="body" class="forum__textarea" placeholder="Расскажите о чем тема..." rows="3"></textarea>
+                    </div>
+                </div>
+                <div class="forum__row">
+                    <div class="forum__col">
+                        <label class="forum__label">Категория</label>
+                        <select name="category" class="forum__select">
+                            <option value="Общее">Общее</option>
+                            <option value="Помощь">Помощь</option>
+                            <option value="Баги">Баги</option>
+                            <option value="События">События</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="forum__submit">Опубликовать</button>
+            </form>
+
+            <!-- Список тем -->
+            <div class="forum__threads" id="forum-threads">
+                <p class="forum__empty">Тем пока нет. Создайте первую тему.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p class="footer__copy">© <span id="year">2026</span> USSR SPACE</p>
+            <p class="footer__site">ussr.space</p>
+            <p class="footer__powered">Powered by <span class="footer__author">zen1thhstar</span></p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>IP скопирован!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
